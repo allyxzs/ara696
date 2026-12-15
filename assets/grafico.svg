@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340">
+<rect width="680" height="340" fill="#fdf3e3"/>
+<text x="32" y="44" font-family="Georgia,serif" font-size="23" fill="#5b3a1e">ARA 696 · aniversários por mês (demo)</text>
+<rect x="44" y="210" width="34" height="60" rx="5" fill="#c94f6d"/>
+<rect x="58" y="192" width="6" height="18" fill="#fff7e0"/>
+<ellipse cx="61" cy="184" rx="5" ry="8" fill="#f2b13c"/>
+<text x="55" y="170" font-family="Georgia,serif" font-size="15" fill="#5b3a1e">1</text>
+<text x="48" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">jan</text>
+<rect x="96" y="210" width="34" height="60" rx="5" fill="#e07b39"/>
+<rect x="110" y="192" width="6" height="18" fill="#fff7e0"/>
+<ellipse cx="113" cy="184" rx="5" ry="8" fill="#f2b13c"/>
+<text x="107" y="170" font-family="Georgia,serif" font-size="15" fill="#5b3a1e">1</text>
+<text x="100" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">fev</text>
+<rect x="148" y="270" width="34" height="0" rx="5" fill="#d9a62b"/>
+<text x="152" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">mar</text>
+<rect x="200" y="270" width="34" height="0" rx="5" fill="#3e9c5f"/>
+<text x="204" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">abr</text>
+<rect x="252" y="270" width="34" height="0" rx="5" fill="#2e7fb8"/>
+<text x="256" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">mai</text>
+<rect x="304" y="270" width="34" height="0" rx="5" fill="#6b5b95"/>
+<text x="308" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">jun</text>
+<rect x="356" y="270" width="34" height="0" rx="5" fill="#c94f6d"/>
+<text x="360" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">jul</text>
+<rect x="408" y="270" width="34" height="0" rx="5" fill="#e07b39"/>
+<text x="412" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">ago</text>
+<rect x="460" y="270" width="34" height="0" rx="5" fill="#d9a62b"/>
+<text x="464" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">set</text>
+<rect x="512" y="270" width="34" height="0" rx="5" fill="#3e9c5f"/>
+<text x="516" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">out</text>
+<rect x="564" y="270" width="34" height="0" rx="5" fill="#2e7fb8"/>
+<text x="568" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">nov</text>
+<rect x="616" y="90" width="34" height="180" rx="5" fill="#6b5b95"/>
+<rect x="630" y="72" width="6" height="18" fill="#fff7e0"/>
+<ellipse cx="633" cy="64" rx="5" ry="8" fill="#f2b13c"/>
+<text x="627" y="50" font-family="Georgia,serif" font-size="15" fill="#5b3a1e">3</text>
+<text x="620" y="294" font-family="Georgia,serif" font-size="14" fill="#5b3a1e">dez</text>
+<text x="32" y="326" font-family="Georgia,serif" font-size="13" fill="#9a7a55">referência fixa: 2026-12-15 · nada é enviado a ninguém</text></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="36" fill="#fdf3e3"/>
+<rect x="96" y="34" width="14" height="46" rx="4" fill="#f2b8c6"/>
+<rect x="130" y="34" width="14" height="46" rx="4" fill="#a8d8ea"/>
+<ellipse cx="103" cy="26" rx="8" ry="13" fill="#f2b13c"/>
+<ellipse cx="137" cy="26" rx="8" ry="13" fill="#f2b13c"/>
+<rect x="62" y="80" width="116" height="26" rx="13" fill="#fff7ee"/>
+<rect x="62" y="102" width="116" height="34" fill="#8a4b2a"/>
+<rect x="48" y="136" width="144" height="40" rx="8" fill="#c94f6d"/>
+<ellipse cx="120" cy="188" rx="96" ry="12" fill="#d9c6a5"/>
+<text x="120" y="228" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#5b3a1e">ARA 696</text>
+</svg>
