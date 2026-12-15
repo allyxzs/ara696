@@ -1,0 +1,45 @@
+{
+  "contatos": [
+    {
+      "nome": "Dona Cida",
+      "aniversario": "1956-12-15",
+      "relacao": "mãe",
+      "interesse": "um almoço em família",
+      "ultimo_contato": "2026-12-14"
+    },
+    {
+      "nome": "Rafael Souza",
+      "aniversario": "1996-12-18",
+      "relacao": "amigo",
+      "interesse": "uma partida de futebol",
+      "ultimo_contato": "2026-09-01"
+    },
+    {
+      "nome": "Beatriz Lima",
+      "aniversario": "12-25",
+      "relacao": "amiga",
+      "interesse": "um café",
+      "ultimo_contato": "2026-12-01"
+    }
+  ],
+  "encontros": [
+    {
+      "titulo": "Almoço de aniversário da Dona Cida",
+      "data": "2026-12-15",
+      "participantes": [
+        "Dona Cida",
+        "Tia Marta"
+      ],
+      "local": "casa da mãe"
+    },
+    {
+      "titulo": "Churrasco do Rafael",
+      "data": "2026-12-20",
+      "participantes": [
+        "Rafael Souza",
+        "Beatriz Lima"
+      ],
+      "local": "sítio"
+    }
+  ]
+}
